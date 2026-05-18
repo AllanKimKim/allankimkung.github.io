@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Allan Kimkung</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Allan Kimkung</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 40px 20px;">
+        <div class="container">
+            <h1 class="hero-title" style="font-size: 40px;">Portfolio</h1>
+            <p class="hero-subtitle">Data analytics projects demonstrating end-to-end analytical thinking</p>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section style="padding: 40px 20px;">
+        <div class="container" style="max-width: 900px;">
+            
+            <!-- Project 1: Kenya Education Analysis -->
+            <div class="project-card">
+                <h3>🎓 Kenya Education Gender Gap Analysis</h3>
+                <div>
+                    <span class="project-tag">Python</span>
+                    <span class="project-tag">Data Analysis</span>
+                    <span class="project-tag">Pandas</span>
+                    <span class="project-tag">Matplotlib</span>
+                    <span class="project-tag">Education</span>
+                </div>
+                
+                <h4>Problem Statement</h4>
+                <p>
+                    Despite national improvements in education access, significant gender gaps persist in Kenyan primary and 
+                    secondary school enrollment, particularly in rural counties. Education policymakers and NGOs need data-driven 
+                    insights to identify which regions face the largest disparities and should be prioritized for intervention 
+                    programs focused on girls' education.
+                </p>
+
+                <h4>Data Sources</h4>
+                <p>
+                    Kenya National Bureau of Statistics (KNBS) education enrollment data (2020-2024), covering all 47 counties 
+                    with breakdowns by gender, grade level, and urban/rural classification. Dataset includes approximately 
+                    500,000 student enrollment records across five years.
+                </p>
+
+                <h4>Analytical Approach</h4>
+                <ul>
+                    <li><strong>Data Cleaning:</strong> Handled missing values, standardized county naming conventions, filtered 
+                    out incomplete records, and created calculated fields for gender parity ratios</li>
+                    <li><strong>Exploratory Analysis:</strong> Analyzed enrollment trends by gender, identified counties with 
+                    widest gender gaps, examined correlation between rural classification and gender disparities</li>
+                    <li><strong>Statistical Analysis:</strong> Calculated gender parity index (GPI) for each county, performed 
+                    year-over-year trend analysis, segmented counties into priority tiers based on gap severity</li>
+                    <li><strong>Visualization:</strong> Created choropleth maps showing GPI by county, bar charts ranking counties 
+                    by gender gap size, line graphs showing 5-year enrollment trends by gender</li>
+                </ul>
+
+                <h4>Key Findings</h4>
+                <ul>
+                    <li>Turkana, Samburu, and West Pokot counties show the largest gender enrollment gaps (GPI < 0.75), with 
+                    girls' enrollment 25-35% lower than boys'</li>
+                    <li>Gender gaps widen significantly at secondary school transition points (Grade 8 to 9), suggesting targeted 
+                    interventions are needed during this critical period</li>
+                    <li>Rural areas show 2.3x larger gender gaps compared to urban areas within the same counties, indicating 
+                    infrastructure and access barriers beyond cultural factors</li>
+                    <li>5-year trend data shows improvement in 12 counties but stagnation or worsening in 8 counties, requiring 
+                    investigation into what's working vs. failing</li>
+                </ul>
+
+                <h4>Business Recommendations</h4>
+                <ol>
+                    <li><strong>Priority Targeting:</strong> Education NGOs should concentrate resources on Turkana, Samburu, and 
+                    West Pokot for maximum impact. These three counties alone represent 180,000+ girls not enrolled.</li>
+                    <li><strong>Secondary School Interventions:</strong> Implement scholarship or support programs specifically 
+                    targeting girls at Grade 8-9 transition to prevent dropout during this critical period.</li>
+                    <li><strong>Infrastructure Investment:</strong> Rural infrastructure improvements (boarding schools, transport, 
+                    sanitation facilities) may be more effective than purely cultural interventions in high-gap regions.</li>
+                    <li><strong>Replicate Success Models:</strong> Study the 12 improving counties to identify successful 
+                    strategies and scale them to stagnating regions.</li>
+                </ol>
+
+                <h4>Impact Connection</h4>
+                <p style="font-style: italic; color: #555; background: #F5F7FA; padding: 15px; border-radius: 8px; border-left: 4px solid #02C39A;">
+                    This project directly connects to my mission of using data to expand educational access for women and girls. 
+                    By identifying exactly where the largest gender gaps exist and quantifying their severity, this analysis 
+                    provides actionable intelligence for organizations like The Gentle Rise (my team project) or education-focused 
+                    NGOs to deploy resources most effectively. Evidence-based prioritization ensures limited funding goes where 
+                    it will help the most girls.
+                </p>
+
+                <div class="project-links">
+                    <a href="https://github.com/AllanKimKim/kenya-education-analysis" class="btn btn-secondary" target="_blank">
+                        View Code on GitHub →
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        View Full Report (PDF) →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2: Financial Dashboard -->
+            <div class="project-card">
+                <h3>💼 Multi-Country Project Spending Dashboard</h3>
+                <div>
+                    <span class="project-tag">Excel</span>
+                    <span class="project-tag">Power BI</span>
+                    <span class="project-tag">Financial Analysis</span>
+                    <span class="project-tag">Dashboard Design</span>
+                </div>
+                
+                <h4>Problem Statement</h4>
+                <p>
+                    At Rebel Advisory East Africa, we managed infrastructure and climate adaptation projects across six African 
+                    countries with budgets totaling over $2 million. Project managers and finance teams needed real-time visibility 
+                    into spending patterns, budget utilization, and variance analysis to ensure projects stayed on budget and funds 
+                    were allocated efficiently across countries and project phases.
+                </p>
+
+                <h4>Data Sources</h4>
+                <p>
+                    Internal financial data from QuickBooks and Excel budget trackers covering 15 projects across Kenya, Uganda, 
+                    Rwanda, Tanzania, Zambia, and Malawi (2020-2024). Data included invoice records, purchase orders, payroll 
+                    allocations, and vendor payments categorized by project, country, and expense type.
+                </p>
+
+                <h4>Analytical Approach</h4>
+                <ul>
+                    <li><strong>Data Integration:</strong> Consolidated data from multiple Excel files and QuickBooks exports, 
+                    standardized currency conversions to USD, cleaned vendor naming inconsistencies</li>
+                    <li><strong>Data Modeling:</strong> Created relational data model linking projects, budgets, actuals, and 
+                    countries; built calculated measures for budget variance, utilization percentage, and burn rate</li>
+                    <li><strong>Dashboard Design:</strong> Designed interactive Power BI dashboard with filters for country, 
+                    project, date range, and expense category; included drill-down capability from country-level to project-level 
+                    to transaction-level detail</li>
+                    <li><strong>Visualization Selection:</strong> Used waterfall charts for budget-to-actual variance, heat maps 
+                    for spend concentration by country, line graphs for monthly burn rate trends, KPI cards for high-level metrics</li>
+                </ul>
+
+                <h4>Key Insights Delivered</h4>
+                <ul>
+                    <li>Identified that Kenya projects were running 12% over budget while Tanzania projects were 8% under budget, 
+                    suggesting opportunities to reallocate contingency funds</li>
+                    <li>Discovered that contractor payments were the largest variance driver (18% over budget), while materials 
+                    procurement was well-controlled (2% under budget)</li>
+                    <li>Revealed that Q3 spending consistently spiked due to rainy season project delays bunching deliverables 
+                    into Q4, informing better cash flow planning</li>
+                    <li>Showed that Zambia and Malawi projects had slower spending rates than planned, indicating potential 
+                    implementation bottlenecks requiring management attention</li>
+                </ul>
+
+                <h4>Business Impact</h4>
+                <ul>
+                    <li><strong>Faster Decision-Making:</strong> Reduced monthly financial review meetings from 3 hours to 45 
+                    minutes by providing pre-analyzed insights rather than raw data spreadsheets</li>
+                    <li><strong>Proactive Budget Management:</strong> Enabled project managers to identify budget overruns 3-4 
+                    months earlier than previous manual tracking, allowing corrective action before problems became critical</li>
+                    <li><strong>Improved Transparency:</strong> Gave country directors real-time visibility into their portfolio 
+                    performance, fostering accountability and better budget discipline</li>
+                    <li><strong>Better Forecasting:</strong> Historical spending patterns informed more accurate budget estimates 
+                    for new project proposals, reducing variance in subsequent projects by approximately 15%</li>
+                </ul>
+
+                <h4>Technical Skills Demonstrated</h4>
+                <p>
+                    This project showcases my ability to work with messy real-world financial data, design user-friendly 
+                    visualizations for non-technical stakeholders, and translate data insights into actionable business 
+                    recommendations. It demonstrates my understanding of both the technical tools (Excel formulas, Power BI DAX, 
+                    data modeling) and the business context (project finance, budget management, stakeholder communication).
+                </p>
+
+                <div class="project-links">
+                    <a href="#" class="btn btn-secondary">
+                        View Dashboard Demo →
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        View Case Study (PDF) →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coming Soon Section -->
+            <div class="project-card" style="background: linear-gradient(135deg, #F5F7FA 0%, #E8F5F7 100%); border-left: 4px solid #02C39A;">
+                <h3>🚀 More Projects Coming Soon</h3>
+                <p style="font-size: 16px; color: #555;">
+                    I'm currently building additional portfolio projects focused on:
+                </p>
+                <ul style="color: #555;">
+                    <li><strong>Fintech Credit Scoring Analysis:</strong> Using machine learning to predict loan default risk 
+                    for microfinance borrowers in Kenya</li>
+                    <li><strong>EdTech Platform User Behavior:</strong> Analyzing learning app engagement data to identify 
+                    features that improve student retention</li>
+                    <li><strong>Climate Finance ROI Calculator:</strong> Building an interactive tool to help organizations 
+                    evaluate climate adaptation investment options</li>
+                </ul>
+                <p style="font-size: 16px; color: #555; margin-top: 15px;">
+                    Check back soon or <a href="contact.html" style="color: #028090; font-weight: 600;">contact me</a> to discuss 
+                    these projects in detail!
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-tagline">Finance Professional → Data Analyst → Education Impact</p>
+                <div class="footer-links">
+                    <a href="mailto:allan.kimkung@email.com">📧 Email</a>
+                    <a href="https://www.linkedin.com/in/allankimkung" target="_blank">💼 LinkedIn</a>
+                    <a href="https://github.com/AllanKimKim" target="_blank">💻 GitHub</a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Allan Kimkung. All rights reserved.</p>
+                <p class="footer-location">📍 Based in Nairobi, Kenya</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
